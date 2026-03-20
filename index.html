@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THR Idul Fitri</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ===== HALAMAN 1 ===== -->
+<div id="page1" class="page page1 active">
+  <div class="card">
+    <h1 class="title-arab">Idul Fitri</h1>
+    <h2>Selamat Hari Raya</h2>
+
+    <div class="subtitle">1447 H</div>
+
+    <p class="desc">
+      Semoga hari yang fitri ini membawa kedamaian,
+      kebahagiaan, dan keberkahan untuk kita semua.
+      Mohon maaf lahir dan batin.
+    </p>
+
+    <div class="btn-claim" onclick="goToPage2()">
+      🎁 KLAIM THR
+    </div>
+  </div>
+</div>
+
+<!-- ===== HALAMAN 2 ===== -->
+<div id="page2" class="page page2">
+  <h2 class="welcome">SELAMAT DATANG DI</h2>
+  <h1 class="brand">PRATHRMA</h1>
+
+  <p>Selamat Anda berhasil klaim THR</p>
+
+  <div class="box-success">
+    ✔
+    <span>SUKSES</span>
+  </div>
+
+  <h2 class="amount">Rp. 50.000</h2>
+
+  <p>
+    THR berupa saldo ShopeePay<br>
+    Cek saldomu sekarang!
+  </p>
+
+  <button class="btn-enjoy">SELAMAT MENIKMATI</button>
+</div>
+
+<!-- ===== LOADING ===== -->
+<div id="loading" class="loading">
+  <div class="loader-box">
+    <div class="spinner"></div>
+    <p>Memproses THR...</p>
+  </div>
+</div>
+
+<!-- ===== UANG JATUH ===== -->
+<div id="money-container"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
